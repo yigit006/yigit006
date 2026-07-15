@@ -4,7 +4,7 @@
 
 I work on the blue-team side of security — detection engineering, threat hunting and threat intelligence — and I like problems where math actually earns its keep: separating malicious network behavior from noise, scoring risk, correlating weak signals into campaigns.
 
-- 🎓 3rd-year Mathematics & Computer Science @ Eskişehir Osmangazi University
+- 🎓 4rd-year Mathematics & Computer Science @ Eskişehir Osmangazi University
 - 🛡️ CTI Academy **PRISM** certified (Cyber Threat Intelligence) · **Siber Vatan** cybersecurity program trainee
 - 📫 [LinkedIn](https://www.linkedin.com/in/yigit006/) · yigit.yucel.official@gmail.com
 
