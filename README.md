@@ -6,7 +6,6 @@ I work on the blue-team side of security — detection engineering, threat hunti
 
 - 🎓 3rd-year Mathematics & Computer Science @ Eskişehir Osmangazi University
 - 🛡️ CTI Academy **PRISM** certified (Cyber Threat Intelligence) · **Siber Vatan** cybersecurity program trainee
-- 🤝 General Coordinator @ ESOGÜ MACS — organized technical events with speakers from Picus Security, Trendyol, Unico Studio and more
 - 📫 [LinkedIn](https://www.linkedin.com/in/yigit006/) · yigit.yucel.official@gmail.com
 
 ---
